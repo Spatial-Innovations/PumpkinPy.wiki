@@ -2,9 +2,9 @@
 
 ## A multi-purpose Python module
 
-##### By Patrick Huang and Arjun Sahlot
+##### By Arjun Sahlot and Patrick Huang
 
-<br></br>
+<br>
 
 ## Features
 
@@ -34,6 +34,7 @@
     * Invert
     * Change Color Count
     * Dither
+    * Pixelate
   * Image Conversions
     * To PNG
     * To JPG
@@ -50,7 +51,8 @@
     * Map a number from one range to another
 * Pygame Utilities
   * Backgrounds
-    * Create a background with multiple colorful balls moving around
+    * Ball Background
+      * Create a background with multiple colorful balls moving around
   * Elements
     * Button Text
       * Create a button that has text on top of it. It updates according to user actions
@@ -62,6 +64,10 @@
       * Create a bar graph which displays all the given information
     * Color Picker
       * Offers a nice gui for the user to pick their color
+    * Checkbox
+      * Creates a checkbox with the user can interact with
+    * Dropdown
+      * A dropdown menu which allows you to select different items
   * Interface
     * Create a <a href="https://blender.org">Blender</a> like interface
 * Socket Utilities
